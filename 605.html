@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Home Automation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+         }
+h1 {
+            color: #333;
+        }
+.device {
+            display: inline-block;
+            margin: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            width: 200px;
+        }
+img {
+            width: 120px;
+            height: 120px;
+     }
+         button {
+            margin: 5px;
+            padding: 8px 15px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+    </style>
+    <script>
+        function turnOn(id, imgOn) {
+            document.getElementById(id).src = imgOn;
+        }
+function turnOff(id, imgOff) {
+            document.getElementById(id).src = imgOff;
+        }
+    </script>
+</head>
+<body>
+<h1>🏠 Smart Home Automation</h1>
+<!-- LIGHT -->
+<div class="device">
+    <h3>Light</h3>
+    <img id="light" src="light.jpg" alt="Picture">
+    <br>
+    <button onclick="turnOn('light','on light.jpg')">ON</button>
+    <button onclick="turnOff('light','off light.jpg')">OFF</button>
+</div>
+<!-- FAN -->
+<div class="device">
+    <h3>Fan</h3>
+    <img id="fan" src="fan.jpg" alt="picture">
+    <br>
+    <button onclick="turnOn('fan','on fan.jpg')">ON</button>
+    <button onclick="turnOff('fan','off fan.jpg')">OFF</button>
+</div>
+
+<!-- AC -->
+<div class="device">
+    <h3>AC</h3>
+    <img id="ac" src="ac.jpg" alt="picture">
+    <br>
+    <button onclick="turnOn('ac','on ac.jpg')">ON</button>
+    <button onclick="turnOff('ac','off ac.jpg')">OFF</button>
+</div>
+
+<!-- BLUETOOTH -->
+<div class="device">
+    <h3>Bluetooth</h3>
+    <img id="bluetooth" src="bluetooth.jpg" alt="picture">
+    <br>
+    <button onclick="turnOn('bluetooth','on bluetooth.jpg')">ON</button>
+    <button onclick="turnOff('bluetooth','off bluetooth.jpg')">OFF</button>
+</div>
+
+<!-- WIFI -->
+<div class="device">
+    <h3>Wi-Fi</h3>
+    <img id="wifi" src="wifi.jpg" alt="picture">
+    <br>
+    <button onclick="turnOn('wifi','on wifi.jpg')">ON</button>
+    <button onclick="turnOff('wifi','off wifi.jpg')">OFF</button>
+</div>
+
+<!-- REFRIGERATOR -->
+<div class="device">
+    <h3>Refrigerator</h3>
+    <img id="fridge" src="refrigerator.jpg" alt="picture">
+    <br>
+    <button onclick="turnOn('fridge','on refrigerator.jpg')">ON</button>
+    <button onclick="turnOff('fridge','off refrigerator.jpg')">OFF</button>
+</div>
+</body>
+</html>
